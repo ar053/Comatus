@@ -4,22 +4,29 @@ namespace Comatus
 {
     class Character
     {
-        public string Name { get; set; } = string.Empty;
-        public int Health { get; set; }
-        public int MaxHealth { get; set; }
-        public int Attack { get; set; }
-        public int Defense { get; set; }
-        public int Agility { get; set; }
-        public int Luck { get; set; }
-        public int Stamina { get; set; }
-        public int MaxStamina { get; set; }
-        public string[] Inventory { get; set; } = new string[0];
-        public string[] Skills { get; set; } = new string[0];
+        public string Name;
+        public int Health;
+        public int MaxHealth;
+        public int Attack;
+        public int Defense;
+        public int Agility;
+        public int Luck;
+        public int Stamina;
+        public int MaxStamina;
+        public string[] Inventory = new string[0];
+        public string[] Skills = new string[0];
 
-        public Character()
+        public Character(string name, int health, int maxHealth, int attack, int defense, int agility, int luck, int stamina, int maxStamina)
         {
-            Health = MaxHealth;
-            Stamina = MaxStamina;
+            this.Name = name;
+            this.Health = health;
+            this.MaxHealth = maxHealth;
+            this.Attack = attack;
+            this.Defense = defense;
+            this.Agility = agility;
+            this.Luck = luck;
+            this.Stamina = stamina;
+            this.MaxStamina = maxStamina;
         }
     }
 }
