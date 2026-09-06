@@ -8,9 +8,9 @@ namespace Comatus
         {
             Console.Clear();
 
-            Character Sam = new Character("Sam", 100, 100, 10, 5, 8, 3, 50, 50);
+            Character Sam = new Character("Sam", 300, 300, 30, 8, 17, 18, 60, 80);
 
-            Character Comatus = new Character("Swordsmaster Comatus", 100, 100, 10, 5, 8, 3, 50, 50);
+            Character Comatus = new Character("Swordsmaster Comatus", 3000, 3000, 10, 5, 8, 3, 50, 50);
 
             string[] mainChoices =
             {
