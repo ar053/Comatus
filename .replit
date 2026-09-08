@@ -1,7 +1,30 @@
-modules = ["dotnet-7.0"]
+modules = ["dotnet-10.0"]
 
 [nix]
 channel = "stable-25_05"
 
 [agent]
 expertMode = true
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "Comatus"
+
+[[workflows.workflow]]
+name = "Comatus"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "dotnet run --project Comatus/Comatus.csproj"
+
+[workflows.workflow.metadata]
+outputType = "console"
