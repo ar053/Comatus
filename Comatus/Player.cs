@@ -2,21 +2,14 @@ using System;
 
 namespace Comatus;
 
-class Player : IDamageable
+class Player : Combatant
 {
-    public int maxHealth = 100;
-    public int health {get; set;} = 100;
-    public int maxStamina = 30;
-    public int stamina {get; set;} = 30;
-    public String name {get; set;} = "Player";
-
-    public void TakeDamage(int damage)
+    Player(int maxHealth, int maxStamina, String name)
     {
-        health -= damage;
-        if (health < 0)
-        {
-            health = 0;
-        }
+        this.maxHealth = maxHealth;
+        this.health = maxHealth;
+        this.maxStamina = maxStamina;
+        this.stamina = maxStamina;
+        this.name = name;
     }
-    
 }

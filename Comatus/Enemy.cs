@@ -1,19 +1,13 @@
 namespace Comatus;
 
-class Enemy : IDamageable
+class Enemy : Combatant
 {
-    public int maxHealth {get; set;}
-    public int health {get; set;}
-    public int maxStamina {get; set;}
-    public int stamina {get; set;}
-    public String name {get; set;}
-
-    public void TakeDamage(int damage)
+    Enemy(int maxHealth, int maxStamina, String name)
     {
-        health -= damage;
-        if (health < 0)
-        {
-            health = 0;
-        }
+        this.maxHealth = maxHealth;
+        this.health = maxHealth;
+        this.maxStamina = maxStamina;
+        this.stamina = maxStamina;
+        this.name = name;
     }
 }
